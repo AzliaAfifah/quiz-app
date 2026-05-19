@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz App</title>
+</head>
+<body>
+    <div class="app">
+        <h1>Zelia Mind</h1>
+        <div class="quiz">
+            <p id="welcome-text">Welcome to Zelia Mind! Test your knowledge and expand your horizons with our quick trivia challenge. Ready to begin?</p>
+            
+            <h2 id="question">Question goes here</h2>
+            <div id="answer-buttons">
+                <button class="btn">Answer 1</button>
+                <button class="btn">Answer 2</button>
+                <button class="btn">Answer 3</button>
+                <button class="btn">Answer 4</button>
+            </div>
+
+            <div id="score-container">
+                <div class="score-details">
+                    <p class="score-label-top">You answered</p>
+                    <h3 id="score-number">0 / 0</h3>
+                    <p class="score-label-bottom">questions correct</p>
+                </div>
+                <div class="score-actions">
+                    <button id="restart-btn">Play Again</button>
+                    <button id="home-btn">Back to Home</button>
+                </div>
+            </div>
+
+            <button id="next-btn">Next Question</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
